@@ -1,7 +1,8 @@
 ---
 name: design-taste-frontend
 description: >-
-  tasteskill v2, the anti-slop frontend skill. Art direction for websites, distilled from a study of
+  Taste Skill 2.5.1 guidance for public pages with the bundled v2 dashboard and offline workflow.
+  Art direction for websites, distilled from a study of
   247 curated gallery sites (One Page Love, Awwwards Sites of the Day). Deals researched directions
   (idea, composition, type, palette, photographs, section blueprints) from a library, enforces a strict
   no-slop house style with a real-browser inspector, and runs a look-and-fix loop on screenshots. Use
@@ -13,7 +14,17 @@ description: >-
   people work in, with their own run and rules.
 ---
 
-# tasteskill v2
+# Design Taste Frontend
+
+## Choose the workflow
+
+For public pages, start with [the v2.5.1 workflow](V2.5.md). It carries the
+upstream company-site approach into the current project and records where the
+optional pinned toolkit lives. The rest of this file is the bundled v2 workflow
+for authenticated app screens and offline use. For a project with both, keep
+the product identity shared and review the public page and dashboard separately.
+
+# Bundled tasteskill v2
 
 A page built by a model usually looks like the average of every page the model has seen: a centred
 headline over three lines, a little label above it, a row of icon cards, a soft gradient, a few thin
