@@ -29,3 +29,10 @@ original copyright and terms travel with each `SKILL.md`.
 
 If you republish or redistribute, preserve each skill's original `SKILL.md` header and
 link back to its upstream repository. Corrections and removals: open an issue.
+
+## Portable drawer recommendation
+
+The drawer row in `UPSTREAM.md` follows
+[Emil Kowalski's source](https://github.com/emilkowalski/skills/tree/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/pick-ui-library)
+at `cdc447ac47ade70daa931b5134a56f9ba0b26e95`. The original local entrypoint and its manual invocation policy
+are preserved. See [LICENSE](LICENSE).
