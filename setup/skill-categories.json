@@ -1,0 +1,974 @@
+{
+  "accessible-animation": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "admission-coach": [
+    "education",
+    "Экзамены и поступление"
+  ],
+  "afk": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "agency-team": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "agent-desktop": [
+    "operations",
+    "Рантаймы и операционные задачи"
+  ],
+  "agent-reach": [
+    "research",
+    "Поиск и первоисточники"
+  ],
+  "agent-skills-standard": [
+    "operations",
+    "Маршрутизация и упаковка скиллов"
+  ],
+  "algorithmic-art": [
+    "design",
+    "Статичная графика и генерация"
+  ],
+  "anatomy": [
+    "documents",
+    "Схемы и технические иллюстрации"
+  ],
+  "animate": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "animate-expo": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "animation-performance": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "animation-vocabulary": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "anime": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "anthropic-office": [
+    "documents",
+    "Офисные файлы и PDF"
+  ],
+  "apple-design": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "archify": [
+    "documents",
+    "Схемы и технические иллюстрации"
+  ],
+  "ask-emil": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "ask-matt": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "ask-sonner": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "baseline-ui": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "better-accessibility": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "better-colors": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "better-interface": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "better-layout": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "better-motion": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "better-typography": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "better-ui": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "better-writing": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "bmad-method": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "brag": [
+    "media",
+    "Подготовка и монтаж видео"
+  ],
+  "break": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "break-ui": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "build-awwwards-quality-sites": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "build-design": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "canvas-design": [
+    "design",
+    "Статичная графика и генерация"
+  ],
+  "cap": [
+    "media",
+    "Запись экрана, звук и голос"
+  ],
+  "career-ops": [
+    "operations",
+    "Рантаймы и операционные задачи"
+  ],
+  "caveman": [
+    "operations",
+    "Объём контекста и стиль ответов"
+  ],
+  "chatwoot": [
+    "operations",
+    "Рантаймы и операционные задачи"
+  ],
+  "chief-of-staff": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "choreograph": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "clarify-before-action": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "claude-handoff": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "claude-mem": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "cloudflare-defensive-audit": [
+    "security",
+    "Защитный аудит и статический анализ"
+  ],
+  "code-review": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "codebase-design": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "codeql": [
+    "security",
+    "Защитный аудит и статический анализ"
+  ],
+  "component-canvas": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "craft-anything": [
+    "research",
+    "Карты и изучение программ"
+  ],
+  "create-canvas": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "create-design-md": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "davinci-resolve-mcp": [
+    "media",
+    "Подготовка и монтаж видео"
+  ],
+  "design": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "design-md": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "design-system": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "design-taste-frontend": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "detecting-indirect-prompt-injection": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "device-frames": [
+    "design",
+    "Статичная графика и генерация"
+  ],
+  "diagnosing-bugs": [
+    "development",
+    "Отладка и тестирование"
+  ],
+  "diagram-design": [
+    "documents",
+    "Схемы и технические иллюстрации"
+  ],
+  "domain-modeling": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "ecc-workflow": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "emil-design-eng": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "enhance-prompt": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "explain-interface": [
+    "research",
+    "Карты и изучение программ"
+  ],
+  "expo-design-system": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "expo-native-ui": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "expo-project-structure": [
+    "development",
+    "Инструменты и организация кода"
+  ],
+  "expo-router": [
+    "development",
+    "Инструменты и организация кода"
+  ],
+  "filming-software": [
+    "media",
+    "Подготовка и монтаж видео"
+  ],
+  "find-animation-opportunities": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "fixing-accessibility": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "fixing-metadata": [
+    "content",
+    "Маркетинг, рассылки и SEO"
+  ],
+  "fixing-motion-performance": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "freellmapi": [
+    "operations",
+    "Рантаймы и операционные задачи"
+  ],
+  "frontend-design": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "frontend-slides": [
+    "documents",
+    "Презентации"
+  ],
+  "gestures": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "graphify": [
+    "research",
+    "Карты и изучение программ"
+  ],
+  "grill-me": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "grill-with-docs": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "grilling": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "gsd-planning": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "gstack": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "hallmark": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "handoff": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "headroom": [
+    "operations",
+    "Объём контекста и стиль ответов"
+  ],
+  "humanizer": [
+    "content",
+    "Редактура и тексты"
+  ],
+  "hyperframes": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "i-have-adhd": [
+    "operations",
+    "Объём контекста и стиль ответов"
+  ],
+  "ig-audit": [
+    "content",
+    "Instagram"
+  ],
+  "ig-caption": [
+    "content",
+    "Instagram"
+  ],
+  "ig-carousel": [
+    "content",
+    "Instagram"
+  ],
+  "ig-comment": [
+    "content",
+    "Instagram"
+  ],
+  "ig-dm": [
+    "content",
+    "Instagram"
+  ],
+  "ig-human": [
+    "content",
+    "Instagram"
+  ],
+  "ig-plan": [
+    "content",
+    "Instagram"
+  ],
+  "ig-profile": [
+    "content",
+    "Instagram"
+  ],
+  "ig-reel": [
+    "content",
+    "Instagram"
+  ],
+  "ig-reply": [
+    "content",
+    "Instagram"
+  ],
+  "ig-repurpose": [
+    "content",
+    "Instagram"
+  ],
+  "ig-story": [
+    "content",
+    "Instagram"
+  ],
+  "ig-viral": [
+    "content",
+    "Instagram"
+  ],
+  "impeccable": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "implement": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "implement-spec": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "implementing-secret-scanning-with-gitleaks": [
+    "security",
+    "Секреты и цепочка поставок"
+  ],
+  "implementing-threat-modeling-with-mitre-attack": [
+    "security",
+    "Защитный аудит и статический анализ"
+  ],
+  "improve-animations": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "improve-codebase-architecture": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "improve-ui": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "instagram-agent": [
+    "content",
+    "Instagram"
+  ],
+  "integrating-sast-into-github-actions-pipeline": [
+    "security",
+    "Секреты и цепочка поставок"
+  ],
+  "interface-review": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "karpathy-guidelines": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "last30days": [
+    "research",
+    "Поиск и первоисточники"
+  ],
+  "learn-taste": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "loop-me": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "marketing-skills": [
+    "content",
+    "Маркетинг, рассылки и SEO"
+  ],
+  "matt-pocock-workflows": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "mirofish": [
+    "research",
+    "Анализ идей и сценариев"
+  ],
+  "mobile-native": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "motion": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "motionclone": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "next-cache-components-adoption": [
+    "development",
+    "Инструменты и организация кода"
+  ],
+  "next-dev-loop": [
+    "development",
+    "Отладка и тестирование"
+  ],
+  "next-partial-prefetching-adoption": [
+    "development",
+    "Инструменты и организация кода"
+  ],
+  "open-higgsfield-ai": [
+    "media",
+    "Генерация видео и визуальных материалов"
+  ],
+  "open-seo": [
+    "content",
+    "Маркетинг, рассылки и SEO"
+  ],
+  "openmontage": [
+    "media",
+    "Подготовка и монтаж видео"
+  ],
+  "openwhispr": [
+    "media",
+    "Запись экрана, звук и голос"
+  ],
+  "paperclip": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "performing-sca-dependency-scanning-with-snyk": [
+    "security",
+    "Секреты и цепочка поставок"
+  ],
+  "performing-security-headers-audit": [
+    "security",
+    "Защитный аудит и статический анализ"
+  ],
+  "photographing-software": [
+    "design",
+    "Статичная графика и генерация"
+  ],
+  "pick-ui-library": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "planning-with-files": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "platform-android-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-ios-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-ipados-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-macos-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-tvos-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-visionos-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-watchos-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "platform-web-design-guidelines": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "ponytail": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "ponytail-audit": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "ponytail-debt": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "ponytail-gain": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "ponytail-help": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "ponytail-review": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "ppt-master": [
+    "documents",
+    "Презентации"
+  ],
+  "pr": [
+    "development",
+    "Ревью и сопровождение изменений"
+  ],
+  "prompt-master": [
+    "operations",
+    "Маршрутизация и упаковка скиллов"
+  ],
+  "prototype": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "rea-software-study": [
+    "research",
+    "Карты и изучение программ"
+  ],
+  "remotion-best-practices": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "remotion-captions": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "remotion-create": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "remotion-markup": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "remotion-render": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "remotion-studio": [
+    "media",
+    "Видео из HTML и программный рендер"
+  ],
+  "remove-animations": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "research": [
+    "research",
+    "Поиск и первоисточники"
+  ],
+  "retro": [
+    "operations",
+    "Команда, передача и память"
+  ],
+  "review-animations": [
+    "design",
+    "Движение и взаимодействие в UI"
+  ],
+  "sarif-parsing": [
+    "security",
+    "Защитный аудит и статический анализ"
+  ],
+  "securing-github-actions-workflows": [
+    "security",
+    "Секреты и цепочка поставок"
+  ],
+  "semgrep": [
+    "security",
+    "Защитный аудит и статический анализ"
+  ],
+  "senior-fullstack": [
+    "development",
+    "Архитектура и реализация"
+  ],
+  "setup-matt-pocock-skills": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "setup-pre-commit": [
+    "development",
+    "Инструменты и организация кода"
+  ],
+  "setup-ts-deep-modules": [
+    "development",
+    "Инструменты и организация кода"
+  ],
+  "shadcn": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "skill-router": [
+    "operations",
+    "Маршрутизация и упаковка скиллов"
+  ],
+  "slides": [
+    "documents",
+    "Презентации"
+  ],
+  "state-machine": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "stitch-loop": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "stitch-shadcn-ui": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "stop-slop": [
+    "content",
+    "Редактура и тексты"
+  ],
+  "superpowers": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "tailwind-design-system": [
+    "design",
+    "Системы, библиотеки и паттерны"
+  ],
+  "tdd": [
+    "development",
+    "Отладка и тестирование"
+  ],
+  "teach": [
+    "education",
+    "Обучение и сопровождение"
+  ],
+  "testing-api-security-with-owasp-top-10": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "testing-for-broken-access-control": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "testing-for-sensitive-data-exposure": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "testing-for-xss-vulnerabilities": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "testing-jwt-token-security": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "threejs-animation": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-asset-pipeline": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-fundamentals": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-geometry": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-interaction": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-lighting": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-loaders": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-materials": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-performance": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-postprocessing": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-react-three-fiber": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-shaders": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "threejs-textures": [
+    "design",
+    "Трёхмерная графика"
+  ],
+  "to-questionnaire": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "to-spec": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "to-tickets": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "token-economy": [
+    "operations",
+    "Объём контекста и стиль ответов"
+  ],
+  "triage": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "ui-ux-pro-max": [
+    "design",
+    "Арт-дирекция и создание интерфейса"
+  ],
+  "understand-anything": [
+    "research",
+    "Карты и изучение программ"
+  ],
+  "unslop": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "upskill": [
+    "operations",
+    "Маршрутизация и упаковка скиллов"
+  ],
+  "variant": [
+    "design",
+    "Прототипы и компоненты"
+  ],
+  "vercel-composition-patterns": [
+    "development",
+    "Платформы и языки"
+  ],
+  "vercel-react-best-practices": [
+    "development",
+    "Платформы и языки"
+  ],
+  "vercel-react-native-skills": [
+    "development",
+    "Платформы и языки"
+  ],
+  "vizavi-motion": [
+    "media",
+    "Подготовка и монтаж видео"
+  ],
+  "voicestudio": [
+    "media",
+    "Запись экрана, звук и голос"
+  ],
+  "wait-what": [
+    "operations",
+    "Объём контекста и стиль ответов"
+  ],
+  "wayfinder": [
+    "operations",
+    "Планы и формулирование задач"
+  ],
+  "web-design-guidelines": [
+    "design",
+    "Доступность и UX-ревью"
+  ],
+  "wizard": [
+    "operations",
+    "Рантаймы и операционные задачи"
+  ],
+  "wp-block-development": [
+    "development",
+    "Платформы и языки"
+  ],
+  "wp-block-themes": [
+    "development",
+    "Платформы и языки"
+  ],
+  "write-swift": [
+    "development",
+    "Платформы и языки"
+  ],
+  "writing-beats": [
+    "content",
+    "Редактура и тексты"
+  ],
+  "writing-for-agents": [
+    "operations",
+    "Маршрутизация и упаковка скиллов"
+  ],
+  "writing-fragments": [
+    "content",
+    "Редактура и тексты"
+  ],
+  "writing-shape": [
+    "content",
+    "Редактура и тексты"
+  ],
+  "yakit-yak": [
+    "security",
+    "Осмотр поверхности и настройка защиты"
+  ],
+  "youtube-agent": [
+    "content",
+    "YouTube"
+  ],
+  "yt-audit": [
+    "content",
+    "YouTube"
+  ],
+  "yt-chapters": [
+    "content",
+    "YouTube"
+  ],
+  "yt-comment": [
+    "content",
+    "YouTube"
+  ],
+  "yt-edit": [
+    "content",
+    "YouTube"
+  ],
+  "yt-package": [
+    "content",
+    "YouTube"
+  ],
+  "yt-plan": [
+    "content",
+    "YouTube"
+  ],
+  "yt-retention": [
+    "content",
+    "YouTube"
+  ],
+  "yt-script": [
+    "content",
+    "YouTube"
+  ],
+  "yt-seo": [
+    "content",
+    "YouTube"
+  ],
+  "yt-shorts": [
+    "content",
+    "YouTube"
+  ],
+  "yt-viral": [
+    "content",
+    "YouTube"
+  ]
+}

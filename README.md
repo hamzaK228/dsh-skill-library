@@ -20,6 +20,8 @@ python3 setup/install.py --verify
 
 ## Остальные части сетапа
 
+- **[Каталог по темам](catalog/README.md)** — папки для разработки, дизайна, контента и других задач, ссылки на все входы Codex и DSH. После добавления скилла внесите его тему в `setup/skill-categories.json` и обновите индексы командой `python3 setup/build-skill-catalog.py`.
+
 - **[Коллекция из подборок](docs/SKILL-COLLECTION.md)** — источники, адаптеры и выборочная установка в Codex и Claude.
 
 - **[Фронтенд-скиллы и редизайн](docs/FRONTEND-SKILLS.md)** — источники, совместимость и выборочная установка в Codex и Claude Code. В [руководстве по редизайну](docs/FRONTEND-REDESIGN.md) разобран подход к целому продукту на примере SAThack.
