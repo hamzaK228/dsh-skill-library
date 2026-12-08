@@ -1,0 +1,5 @@
+interface:
+  display_name: Karpathy Guidelines
+  short_description: Apply Karpathy-style focused coding on explicit request
+policy:
+  allow_implicit_invocation: false

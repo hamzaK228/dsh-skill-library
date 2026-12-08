@@ -1,0 +1,5 @@
+interface:
+  display_name: GSD Planning
+  short_description: Plan and resume a complex project with explicit GSD-style milest
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career Ops"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Last 30 Days"
+policy:
+  allow_implicit_invocation: false

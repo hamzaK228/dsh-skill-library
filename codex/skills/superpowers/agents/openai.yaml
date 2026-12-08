@@ -1,0 +1,5 @@
+interface:
+  display_name: Superpowers
+  short_description: Apply the Superpowers delivery workflow to an explicitly selecte
+policy:
+  allow_implicit_invocation: false

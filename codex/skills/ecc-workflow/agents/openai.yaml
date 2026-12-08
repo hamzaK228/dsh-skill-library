@@ -1,0 +1,6 @@
+interface:
+  display_name: ECC Workflow
+  short_description: Apply ECC-style working-set and handoff practices on explicit
+    re
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stop Slop"
+policy:
+  allow_implicit_invocation: false

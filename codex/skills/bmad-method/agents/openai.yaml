@@ -1,0 +1,5 @@
+interface:
+  display_name: BMad Method
+  short_description: Plan and deliver a BMad-style software change by explicit invoca
+policy:
+  allow_implicit_invocation: false

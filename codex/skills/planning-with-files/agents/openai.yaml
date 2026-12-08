@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning With Files"
+policy:
+  allow_implicit_invocation: false

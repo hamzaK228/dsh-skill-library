@@ -16,22 +16,29 @@ SKILLS = ('graphify', 'agent-reach', 'mirofish', 'paperclip', 'voicestudio', 'op
 def main():
     manifest = json.loads((ROOT / 'setup/manifest.json').read_text())
     frontend_skills = tuple(manifest.get('frontend_skills', ()))
+    collection_skills = tuple(manifest.get('collection_skills', ()))
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--home', type=Path, default=Path.home())
     p.add_argument('--target', choices=('codex', 'claude', 'both'), default='both')
     selection = p.add_mutually_exclusive_group()
-    selection.add_argument('--skill', action='append', choices=tuple(dict.fromkeys((*SKILLS, *frontend_skills))),
+    selection.add_argument('--skill', action='append', choices=tuple(dict.fromkeys((*SKILLS, *frontend_skills, *collection_skills))),
                            help='Install/verify only this skill; repeat to select several')
     selection.add_argument('--frontend', action='store_true', help='Install/verify the frontend skill pack')
+    selection.add_argument('--collection', action='store_true', help='Install/verify the curated skill collection')
     p.add_argument('--dry-run', action='store_true')
     p.add_argument('--verify', action='store_true')
     p.add_argument('--replace', action='store_true', help='Back up each differing file before replacing it')
     args = p.parse_args()
     home = args.home.expanduser().absolute()
     targets = ('codex', 'claude') if args.target == 'both' else (args.target,)
-    skills = tuple(dict.fromkeys(frontend_skills if args.frontend else args.skill or SKILLS))
+    selected = args.skill or SKILLS
+    if args.frontend:
+        selected = frontend_skills
+    elif args.collection:
+        selected = collection_skills
+    skills = tuple(dict.fromkeys(selected))
     if not skills:
-        raise ValueError('No frontend skills declared in the manifest.')
+        raise ValueError('No skills declared for the selected collection.')
     hashes = manifest['files']
     planned, errors = [], []
     for target in targets:

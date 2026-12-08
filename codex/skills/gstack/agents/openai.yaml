@@ -1,0 +1,5 @@
+interface:
+  display_name: GStack
+  short_description: Use GStack review lenses explicitly
+policy:
+  allow_implicit_invocation: false
