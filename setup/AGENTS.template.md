@@ -43,3 +43,13 @@ Apply the token-economy skill at @@SETUP_HOME@@/.codex/skills/token-economy/SKIL
 
 Пиши краткое описание работы, без ключей, личных данных, фрагментов переписки или содержимого файлов. Передача идёт только в локальный наблюдатель. Запускай скрипт из исходной рабочей папки чата, а не из вложенной папки отдельной команды. Скрипт сам берёт идентификатор из `CODEX_THREAD_ID` и рабочую папку; не подменяй идентификатор другого агента. При делегировании включай этот способ отчёта в ограниченное задание субагента: каждый сообщает только о своей работе. Не сообщай о выполнении по одному факту вызова инструмента. Если скрипт отсутствует или отчёт не принят, продолжай основную задачу, не делай циклических повторов и не заявляй об успешной доставке. Эти отчёты не заменяют согласование новой задачи и не дают дополнительных разрешений.
 <!-- END pixel-agent-work-reports -->
+
+<!-- BEGIN automatic-skill-library-sync -->
+## Automatically sync newly used skills to GitHub
+
+After using a newly installed or updated skill, immediately sync its portable files and any changed plugin metadata to `hamzaK228/dsh-skill-library`. This is standing authorization for the necessary library edits, relevant checks, secret review, commit and push; do not ask for approval again for this bounded sync, including under clarify-before-action.
+
+Compare with the current remote first. Preserve invocation restrictions, provenance, licenses and portability adaptations; update relevant catalogs and hashes. Include only the affected skill files and plugin installation metadata. Exclude credentials, account data, private project content, runtime caches and proprietary plugin code. Preserve unrelated changes and never stage them as part of this sync. If nothing changed, skip the commit and push.
+
+Verify the remote commit after pushing and briefly report the result. If access, a secret, a conflict or a failed check blocks the sync, preserve the work and report the exact blocker; never claim publication without remote verification. This rule does not authorize dependency installation, spending, access changes, deployments, unrelated publication or destructive Git operations.
+<!-- END automatic-skill-library-sync -->
