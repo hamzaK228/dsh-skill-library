@@ -52,3 +52,5 @@ SHA в таблице фиксирует проверенный источник
 | Taste | [`952435f63`](https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0) · MIT | `design-taste-frontend` | existing. Existing Taste entrypoint. Preserve the installed version. Source SHA records the upstream head inspected, not an upgrade to that revision. |
 | UI UX Pro Max | [`ad81b313f`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/ad81b313fe9708039bde40a286605540bab736e9) · MIT | `ui-ux-pro-max` | existing. Existing portable UI research workflow. Source SHA records the upstream head inspected, not an upgrade to that revision. |
 | Understand Anything | [`b232f3564`](https://github.com/Egonex-AI/Understand-Anything/tree/b232f356446295e4eaa05b9b285e08ce5cd5e8a0) · MIT | `understand-anything` | adapter. Codebase and knowledge graph exploration entrypoint. Interactive dashboard and plugin pipelines require an existing checkout or plugin. |
+
+[Правила выбора и примеры](../codex/skills/skill-router/references/collection-routing.md) доступны в skill-router для обоих ассистентов.
