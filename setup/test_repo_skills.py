@@ -22,7 +22,7 @@ class RepoSkillsTests(unittest.TestCase):
             self.assertIn('"changed_files": 0', self.run_install(home).stdout)
             for name in ('graphify', 'agent-reach', 'mirofish', 'paperclip', 'voicestudio', 'open-seo',
                          'motionclone', 'davinci-resolve-mcp', 'openmontage', 'youtube-agent',
-                         'instagram-agent', 'open-higgsfield-ai', 'openwhispr', 'chatwoot', 'cap'):
+                         'instagram-agent', 'open-higgsfield-ai', 'openwhispr', 'chatwoot', 'cap', 'craft-anything'):
                 self.assertEqual((home/'.codex/skills'/name/'SKILL.md').read_bytes(), (home/'.claude/skills'/name/'SKILL.md').read_bytes())
 
     def test_selected_skills_preserve_unselected_and_other_target(self):

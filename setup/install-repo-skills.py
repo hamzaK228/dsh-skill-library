@@ -10,7 +10,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ('graphify', 'agent-reach', 'mirofish', 'paperclip', 'voicestudio', 'open-seo',
           'motionclone', 'davinci-resolve-mcp', 'openmontage', 'youtube-agent', 'instagram-agent',
-          'open-higgsfield-ai', 'openwhispr', 'chatwoot', 'cap')
+          'open-higgsfield-ai', 'openwhispr', 'chatwoot', 'cap', 'craft-anything')
 
 
 def main():

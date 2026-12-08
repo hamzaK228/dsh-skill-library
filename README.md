@@ -1,6 +1,6 @@
 # DSH Skill Library · portable Codex setup
 
-Переносимый снимок моего сетапа с обновлением скиллов на **2 декабря 2026**: **183 локальных скилла Codex**, **283 профиля Agency Agents**, исходники доработанного **Pixel Agents** и список **38 плагинов/компонентов Codex** с инструкциями подключения. Исходная библиотека **91 скилла DSH** сохранена отдельно.
+Переносимый снимок моего сетапа с обновлением скиллов на **8 декабря 2026**: **184 локальных скилла Codex**, **283 профиля Agency Agents**, исходники доработанного **Pixel Agents** и список **38 плагинов/компонентов Codex** с инструкциями подключения. Исходная библиотека **91 скилла DSH** сохранена отдельно.
 
 ## Быстрый старт
 
@@ -26,7 +26,7 @@ python3 setup/install.py --verify
 
 - **Admission Coach** — поступление, подготовка к экзаменам, эссе и исследование университетов; добавлены актуальные правила выбора движка и проверки motion-роликов в `vizavi-motion`.
 
-- **[15 интеграций для Codex и Claude Code](docs/REPO-INTEGRATIONS.md)** — включая MotionClone, DaVinci Resolve MCP, OpenMontage, YouTube, Instagram, Open Higgsfield AI, OpenWhispr, Chatwoot и Cap. VoiceStudio и Open SEO обновлены. Выборочная установка поддерживает `--skill NAME`; приложения и подключения настраиваются отдельно.
+- **[16 интеграций для Codex и Claude Code](docs/REPO-INTEGRATIONS.md)** — включая MotionClone, DaVinci Resolve MCP, OpenMontage, YouTube, Instagram, Open Higgsfield AI, OpenWhispr, Chatwoot, Cap и Craft Anything. VoiceStudio и Open SEO обновлены. Выборочная установка поддерживает `--skill NAME`; приложения и подключения настраиваются отдельно.
 
 - **[Pixel Agents: установка и запуск](docs/PIXEL-AGENTS.md)** — локальный офис, наблюдение за агентами, отчёты, задачи, календарь и отдельная настройка Telegram. Это наблюдатель; назначение задачи в календаре само не запускает агента.
 - **[Плагины](docs/PLUGINS.md)** — установите через каталог Codex и подключите свои аккаунты. Их приватные серверы, проприетарный код и права доступа репозиторий не переносит.

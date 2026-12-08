@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-08",
   "home_placeholder": "@@SETUP_HOME@@",
-  "skills": 183,
+  "skills": 184,
   "agency_profiles": 283,
   "files": {
     "codex/agents/agency_academic_anthropologist.toml": "2c5f7a5738a32fdafe205fe74ae411f014c1605c7fdd846a445c0850e713e614",
@@ -892,6 +892,9 @@
     "codex/skills/component-canvas/LICENSE": "c615621c4cc1676ccde194e7a01b6469ba477780251bd71e007fc473a49c2c2b",
     "codex/skills/component-canvas/SKILL.md": "2366f761d66d0ee626911493bdc9b05556cd90155553d57682c792f869c2d0a9",
     "codex/skills/component-canvas/SOURCE-NOTICE.md": "443a87b0fbece9d93832420e98af7af064338638f19205419a73f5bdf84db304",
+    "codex/skills/craft-anything/SKILL.md": "45de4af9af5028d0f8e96c9f6e61be45629efb6184edd0a82b96e493eba83bad",
+    "codex/skills/craft-anything/SOURCE-NOTICE.md": "9d7b4d9ec37436c14270283b3c990a27ef0a040fe3ae3b4409cf0861d43fc168",
+    "codex/skills/craft-anything/references/runtime.md": "35bd10f104cdd229c5cc767167d99543004a8a1799ebffd114d1c7fce54a050f",
     "codex/skills/create-canvas/LICENSE": "c615621c4cc1676ccde194e7a01b6469ba477780251bd71e007fc473a49c2c2b",
     "codex/skills/create-canvas/SKILL.md": "4ac17be4a24d8bbf2fc59af8340a996b726fbcf61624313f02fc41a5034a999a",
     "codex/skills/create-canvas/SOURCE-NOTICE.md": "6936619a14db3cc69cd85c4754fdb9600da818e595d6f6ef8e1efbc80f95c6fe",

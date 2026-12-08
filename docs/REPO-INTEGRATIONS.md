@@ -1,6 +1,6 @@
 # Repository integrations for Codex and Claude Code
 
-Added 6 November 2026, expanded and refreshed 9 November 2026. These 15 portable instruction integrations support **Codex and Claude Code**. CLI/application runtimes are separate from skill files. Existing DSH source skills remain unchanged.
+Added 6 November 2026, expanded and refreshed 9 November 2026. These 16 portable instruction integrations support **Codex and Claude Code**. CLI/application runtimes are separate from skill files. Existing DSH source skills remain unchanged.
 
 | Skill | Upstream revision | Runtime | Invocation |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Added 6 November 2026, expanded and refreshed 9 November 2026. These 15 portable
 | `openwhispr` | OpenWhispr/openwhispr `e74d1b0bc947088944d7cbd5afb159aa0977694d` | Separate desktop dictation app/models | Task-specific discovery |
 | `chatwoot` | chatwoot/chatwoot `d262508b6b6f7386d05f1470a7e840141c3e561b` | User-selected support instance/API | Task-specific discovery |
 | `cap` | capsoftware/cap `a42f8f44f61c02b50302d755c41a7b739947a3e7` | Separate screen recorder/cloud or self-hosted service | Task-specific discovery |
+| `craft-anything` | storytold/craft-anything `402c97e6c71bcdccc6f2a4fdf08e97c0d1aa4846` | Separate Rust application / CLI / MCP; authenticated builder when needed | Task-specific discovery |
 
 MiroFish does not supply an upstream skill/plugin/MCP server at this revision. Its local adapter explains how to set up and operate the real application; it cannot simulate without the application and configured providers.
 
@@ -97,3 +98,7 @@ Nine new adapters were added and VoiceStudio/Open SEO were refreshed. The eleven
 Important availability notes: [MotionClone](https://motionclone.lol/agents) documents a Windows/Codex reconstruction app and exported HyperFrames editing; its linked GitHub repository returned 404 during review. Claude can edit an export, but native Claude reconstruction is not documented. Open Higgsfield AI's pinned README describes Muapi while the actual imported client uses KIE; inspect implementation before selecting credentials, models or prices. OpenWhispr, Chatwoot and Cap adapters use real documented CLI/API contracts but require separately configured runtimes/access. OpenMontage keeps its internal pipeline/provider skills project-scoped instead of adding its entire catalog globally.
 
 This update is local to the library checkout; no commit, push or GitHub publication was performed.
+
+## Craft Anything adapter, 8 December 2026
+
+Added an original portable adapter for Codex and Claude Code. Install only this adapter with `python3 setup/install-repo-skills.py --skill craft-anything`; check with `--skill craft-anything --verify`. Its runtime reference covers explicit Clean room/Deep selection, evidence and rebuild checks, client approval differences, and separate application/MCP setup. Installing the adapter does not install Rust, the application, dependencies or an MCP connection. Runtime and authenticated builder behavior remain untested locally.
