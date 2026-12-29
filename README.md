@@ -28,7 +28,9 @@ python3 setup/install.py --verify
 
 - **[Humanizer](codex/skills/humanizer/SOURCE-NOTICE.md)** — редактура текста с сохранением исходных фактов и авторского голоса. В Codex вызывается через `$humanizer`.
 
-- **Admission Coach** — поступление, подготовка к экзаменам, эссе и исследование университетов; добавлены актуальные правила выбора движка и проверки motion-роликов в `vizavi-motion`.
+- **[Admission Coach: поступление в университет](docs/ADMISSION.md)** — список вузов, гранты, Common App, рекомендации, эссе и экзамены. Ставится отдельно одной командой, в Codex или Claude Code.
+
+- **`vizavi-motion`** — добавлены актуальные правила выбора движка и проверки motion-роликов.
 
 - **[16 интеграций для Codex и Claude Code](docs/REPO-INTEGRATIONS.md)** — включая MotionClone, DaVinci Resolve MCP, OpenMontage, YouTube, Instagram, Open Higgsfield AI, OpenWhispr, Chatwoot, Cap и Craft Anything. VoiceStudio и Open SEO обновлены. Выборочная установка поддерживает `--skill NAME`; приложения и подключения настраиваются отдельно.
 

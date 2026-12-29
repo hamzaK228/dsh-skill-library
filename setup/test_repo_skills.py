@@ -58,6 +58,17 @@ class RepoSkillsTests(unittest.TestCase):
             self.assertEqual(verify.returncode, 0, verify.stderr)
             self.assertEqual(json.loads(verify.stdout)['changed_files'], 0)
 
+    def test_admission_pack_installs_only_the_declared_skills(self):
+        with tempfile.TemporaryDirectory(prefix='admission skill home ') as d:
+            home = Path(d)
+            result = self.run_install(home, '--admission', '--target', 'claude')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertFalse((home/'.codex').exists())
+            self.assertEqual(sorted(p.name for p in (home/'.claude/skills').iterdir()), ['admission-coach', 'research'])
+            self.assertTrue((home/'.claude/skills/admission-coach/references/college-list.md').is_file())
+            verify = self.run_install(home, '--admission', '--target', 'claude', '--verify')
+            self.assertEqual(verify.returncode, 0, verify.stderr)
+
     def test_conflict_preserved_and_replace_backed_up(self):
         with tempfile.TemporaryDirectory() as d:
             home=Path(d); dest=home/'.claude/skills/graphify/SKILL.md'

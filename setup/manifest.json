@@ -290,12 +290,16 @@
     "codex/skills/accessible-animation/README.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "codex/skills/accessible-animation/SKILL.md": "29d5fec1be9fa5e978738c313678974f61c06443e02ffce1bdc20434dfb0a767",
     "codex/skills/accessible-animation/references/patterns.md": "baebceae2c8e1eef8f6095abb05384b5caf3500380bba3d8dff6bec019445f17",
-    "codex/skills/admission-coach/SKILL.md": "1c24fbacf13901efaf18e49a0bea5bfbaf4229b18989c76eab3df49775e4064f",
+    "codex/skills/admission-coach/SKILL.md": "de6eef7e6901ac11f0579f9de4aa886e352909b7e91f5a27c0e71336ce9f5187",
     "codex/skills/admission-coach/agents/openai.yaml": "885be0c16a9e7c4302ec2cf0430c2b9d54f4b532cb2c3e9e57d6d93edbcbc64a",
-    "codex/skills/admission-coach/references/essay-coaching.md": "fa2f2731b1a1ba31fc213514e0701018ffd583e6b8b8b9d582f6469668e71911",
+    "codex/skills/admission-coach/references/application-forms.md": "0a705fdd603ec5d73d1670f0f45bfebefe97137e6971705f30259341c525ced3",
+    "codex/skills/admission-coach/references/college-list.md": "595aa477a7ffee970efd013a15724f131293489f573c76d3a1c4033d23c370d5",
+    "codex/skills/admission-coach/references/essay-coaching.md": "b2cdb882829aa3b41b921dd528804ad0867fcf0bc367b0ddb96aaba738612ed5",
     "codex/skills/admission-coach/references/exam-tutoring.md": "c8cce3d9eacf42b4715acf25e7d44f9ec32306144c33b8a89e62ae0bba5840fa",
     "codex/skills/admission-coach/references/planning-progress.md": "4584633b5c08de44e7069da5253d997ee0d1c60f545e05c7e04a0287e3fe0344",
+    "codex/skills/admission-coach/references/recommendations.md": "d45786c8b3167cfad63517ead29295af279a0dae21ff40b2c528dad0220a4091",
     "codex/skills/admission-coach/references/research.md": "273ac9b69454bcb9147de91125fb87993b7bc1edf69ed5a2a1a283240874cadd",
+    "codex/skills/admission-coach/references/tracker-page.md": "639ef65213fb7bcbaf21cde0001cc506ebd2a2bd1de80e0ba9e3aaf3defc52ee",
     "codex/skills/afk/LICENSE": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
     "codex/skills/afk/SKILL.md": "692518928f36512013c5d9ecc42a39809431f16b836685140d5a7f739201b90e",
     "codex/skills/afk/SOURCE-NOTICE.md": "4b95ab2800c34ea10cf6080db479ede59292ca08616688e292076d4bbed00fc7",
@@ -2971,5 +2975,9 @@
     "writing-for-agents",
     "writing-fragments",
     "writing-shape"
+  ],
+  "admission_skills": [
+    "admission-coach",
+    "research"
   ]
 }

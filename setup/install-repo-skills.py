@@ -17,14 +17,16 @@ def main():
     manifest = json.loads((ROOT / 'setup/manifest.json').read_text())
     frontend_skills = tuple(manifest.get('frontend_skills', ()))
     collection_skills = tuple(manifest.get('collection_skills', ()))
+    admission_skills = tuple(manifest.get('admission_skills', ()))
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--home', type=Path, default=Path.home())
     p.add_argument('--target', choices=('codex', 'claude', 'both'), default='both')
     selection = p.add_mutually_exclusive_group()
-    selection.add_argument('--skill', action='append', choices=tuple(dict.fromkeys((*SKILLS, *frontend_skills, *collection_skills))),
+    selection.add_argument('--skill', action='append', choices=tuple(dict.fromkeys((*SKILLS, *frontend_skills, *collection_skills, *admission_skills))),
                            help='Install/verify only this skill; repeat to select several')
     selection.add_argument('--frontend', action='store_true', help='Install/verify the frontend skill pack')
     selection.add_argument('--collection', action='store_true', help='Install/verify the curated skill collection')
+    selection.add_argument('--admission', action='store_true', help='Install/verify the university admission pack')
     p.add_argument('--dry-run', action='store_true')
     p.add_argument('--verify', action='store_true')
     p.add_argument('--replace', action='store_true', help='Back up each differing file before replacing it')
@@ -36,6 +38,8 @@ def main():
         selected = frontend_skills
     elif args.collection:
         selected = collection_skills
+    elif args.admission:
+        selected = admission_skills
     skills = tuple(dict.fromkeys(selected))
     if not skills:
         raise ValueError('No skills declared for the selected collection.')
